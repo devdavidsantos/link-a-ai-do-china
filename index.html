@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@acaidochinaoficial | Links</title>
+    <meta name="description" content="O melhor açai do RJ" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Esconde a barra de rolagem mas mantém a funcionalidade */
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      
+      @keyframes bounce-x {
+        0%, 100% { transform: translateX(0); }
+        50% { transform: translateX(5px); }
+      }
+      .animate-bounce-x {
+        animation: bounce-x 1s infinite;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'media',
+        theme: {
+          extend: {
+            animation: {
+              'gradient-pulse': 'gradient 8s ease infinite alternate',
+              'fade-in-down': 'fadeInDown 0.8s ease-out',
+            },
+            keyframes: {
+              gradient: {
+                '0%': { backgroundPosition: '0% 50%' },
+                '50%': { backgroundPosition: '100% 50%' },
+                '100%': { backgroundPosition: '0% 50%' },
+              },
+              fadeInDown: {
+                '0%': { opacity: '0', transform: 'translateY(-20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+            },
+            colors: {
+              brand: {
+                purple: '#6a0dad',
+                dark: '#2a2a2a',
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-CAtpp8Tr.js"></script>
+</head>
+  <body class="bg-gradient-to-br from-indigo-900 via-purple-800 to-fuchsia-900 bg-[length:300%_300%] animate-gradient-pulse text-white min-h-screen selection:bg-purple-500 selection:text-white">
+    <div id="root"></div>
+</body>
+</html>
